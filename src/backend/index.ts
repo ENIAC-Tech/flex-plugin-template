@@ -19,7 +19,7 @@ export default class YourPlugin extends FlexPluginBase {
           name: 'Example Unit',
           categoryId: 'plugin',
           icon: 'mdi-puzzle',
-          hasFunctionEditor: true,
+          hasFunctionEditor: true, functionEditorScope: 'unit' as const,
           hasAppearanceEditor: false,
           hasView: false,
           layouts: {
