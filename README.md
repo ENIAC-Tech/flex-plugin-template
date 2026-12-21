@@ -57,9 +57,12 @@ If your plugin talks to internet or LAN services, also set `requiresNetwork: tru
 
 ## Manifest Fields
 
+Replace `assets/icon.svg` to customize the icon next to the plugin name in Settings, its dialog and the Marketplace. You can also set `"icon": "assets/icon.png"` or `"icon": "mdi-rocket-launch"` in `manifest.json`. Commit the image with the plugin. Use a self-contained square image up to 1 MiB. Omit the field for the default puzzle icon. Unit and library icons are independent.
+
 | Field | Description |
 |---|---|
 | `uuid` | Marketplace identity, usually `@username/plugin-name`. |
+| `icon` | Optional MDI name or case-sensitive SVG or PNG path under `assets/`, relative to the manifest. |
 | `minHostVersion` | Minimum FlexStudio version required by the plugin. |
 | `native` | Whether the plugin uses native Node.js addons. |
 | `platforms` | Supported OS and architecture combinations. |
@@ -114,6 +117,7 @@ The `runtime-status` example in `src/backend/index.ts` publishes an initial snap
 src/backend/index.ts              # Plugin backend entry point
 src/frontend/                     # UI pages, Vue 3, Vuetify 3
 locales/en.json                   # i18n strings
+assets/icon.svg                   # Plugin icon copied into the package
 manifest.json                     # Plugin manifest
 package.json                      # Plugin package metadata and local version source
 tsconfig.json

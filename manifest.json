@@ -2,6 +2,7 @@
   "schemaVersion": "1.0",
   "uuid": "@your-username/your-plugin-name",
   "name": "Your Plugin Name",
+  "icon": "assets/icon.svg",
   "repo": "https://github.com/your-username/your-plugin-name",
   "description": "A short description of your plugin.",
   "author": {
